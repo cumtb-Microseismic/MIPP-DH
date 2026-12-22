@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+work/
+*.bin
+*.npy
+*.npz
+*.segy
+*.sgy
+*.zip
+*.pt
+!mippdh.pt
+.env
